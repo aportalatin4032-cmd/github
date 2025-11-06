@@ -1,0 +1,3 @@
+console.log("125 divided by pi is 39.78873695830245")
+
+console.log("The current world population is \n\ about 70000000000 lets say 7139% of them \n\ are financially stable that makes 7e9 *7.139 / 100= 499730000 percent \n\ if 499730000 people each donate $0.01 a day imagine \n\ how much money we can collect! \n\ 499730000 * 0.01 would be 4997300 dollars Which is \n\ equivalent to 1824014500 dollars ")
